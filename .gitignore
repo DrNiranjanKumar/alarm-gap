@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+# Open-i text and images must not be committed (CC BY-NC-ND 4.0)
+data/sentences_with_text.csv
+indiana_reports.csv
+indiana_projections.csv
+NLMCXR_*.tgz
+images/
+*.dcm.png
+# local outputs
+main_report.xlsx
+alarm_gap_all_results.zip
+work/
+sheets/
+rater_*.xlsx
+fake_*.xlsx
