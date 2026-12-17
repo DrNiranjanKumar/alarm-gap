@@ -8,6 +8,11 @@ authors:
 license: MIT
 repository-code: "https://github.com/DrNiranjanKumar/alarm-gap"
 version: "1.0.0"
+doi: 10.5281/zenodo.25336170
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25336170
+    description: "Zenodo archive of this repository"
 date-released: "2026-12-17"
 keywords:
   - radiology reports

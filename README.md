@@ -9,6 +9,7 @@ We asked 24 lay readers how worried each of 600 chest X-ray report sentences wou
 (Bio_ClinicalBERT, RoBERTa) and an instruction-tuned LLM (Qwen3-4B) predict it. We also ran wording ablations.
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DrNiranjanKumar/alarm-gap/blob/main/notebooks/reproduce_paper.ipynb)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25336170.svg)](https://doi.org/10.5281/zenodo.25336170)
 
 ## Reproduce the paper in one go
 
@@ -110,5 +111,5 @@ CC BY-NC-ND 4.0. Details in `DATA_LICENSE.md`.
 
 ## Citation
 
-See `CITATION.cff` (GitHub shows a "Cite this repository" button). Please also cite the source collection:
+Code and data: https://doi.org/10.5281/zenodo.25336170 (archived on Zenodo). See `CITATION.cff` (GitHub shows a "Cite this repository" button). Please also cite the source collection:
 Demner-Fushman et al. (2016), *JAMIA* 23(2), 304-310, https://doi.org/10.1093/jamia/ocv080.
