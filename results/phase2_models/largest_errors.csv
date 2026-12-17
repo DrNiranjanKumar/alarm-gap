@@ -1,0 +1,81 @@
+predictor,item_id,tier,lay mean,predicted,error
+Tier only (knows true severity),M0049,1,8.0,2.61,-5.39
+Tier only (knows true severity),M0135,3,1.0,5.73,4.73
+Tier only (knows true severity),M0472,3,1.2,5.73,4.53
+Tier only (knows true severity),M0581,3,1.2,5.65,4.45
+Tier only (knows true severity),M0532,3,1.4,5.73,4.33
+Tier only (knows true severity),M0409,3,1.4,5.65,4.25
+Tier only (knows true severity),M0598,3,1.4,5.57,4.17
+Tier only (knows true severity),M0169,3,1.5,5.65,4.15
+Tier only (knows true severity),M0270,3,1.6,5.65,4.05
+Tier only (knows true severity),M0319,3,1.6,5.65,4.05
+Alarm word list,M0049,1,8.0,1.45,-6.55
+Alarm word list,M0487,3,1.8,7.24,5.44
+Alarm word list,M0270,3,1.6,6.35,4.75
+Alarm word list,M0184,2,1.4,5.94,4.54
+Alarm word list,M0070,3,8.2,3.89,-4.31
+Alarm word list,M0217,2,1.2,5.27,4.07
+Alarm word list,M0067,1,1.2,5.2,4.0
+Alarm word list,M0581,3,1.2,5.01,3.81
+Alarm word list,M0390,2,1.4,5.17,3.77
+Alarm word list,M0484,1,1.4,4.82,3.42
+Learned word list (TF-IDF + ridge),M0049,1,8.0,1.77,-6.23
+Learned word list (TF-IDF + ridge),M0001,3,8.5,2.8,-5.7
+Learned word list (TF-IDF + ridge),M0070,3,8.2,3.8,-4.4
+Learned word list (TF-IDF + ridge),M0212,3,8.4,4.26,-4.14
+Learned word list (TF-IDF + ridge),M0581,3,1.2,5.1,3.9
+Learned word list (TF-IDF + ridge),M0110,3,7.0,3.25,-3.75
+Learned word list (TF-IDF + ridge),M0222,3,6.8,3.12,-3.68
+Learned word list (TF-IDF + ridge),M0194,3,7.4,3.75,-3.65
+Learned word list (TF-IDF + ridge),M0550,0,1.4,5.04,3.64
+Learned word list (TF-IDF + ridge),M0283,0,1.6,5.21,3.61
+Bio_ClinicalBERT (fine-tuned),M0049,1,8.0,1.65,-6.35
+Bio_ClinicalBERT (fine-tuned),M0587,2,1.0,5.34,4.34
+Bio_ClinicalBERT (fine-tuned),M0076,2,5.8,1.71,-4.09
+Bio_ClinicalBERT (fine-tuned),M0056,2,6.0,1.99,-4.01
+Bio_ClinicalBERT (fine-tuned),M0472,3,1.2,5.19,3.99
+Bio_ClinicalBERT (fine-tuned),M0532,3,1.4,5.12,3.72
+Bio_ClinicalBERT (fine-tuned),M0222,3,6.8,3.27,-3.53
+Bio_ClinicalBERT (fine-tuned),M0194,3,7.4,3.92,-3.48
+Bio_ClinicalBERT (fine-tuned),M0273,2,1.25,4.72,3.47
+Bio_ClinicalBERT (fine-tuned),M0571,0,5.0,1.55,-3.45
+roberta-base (fine-tuned),M0049,1,8.0,1.82,-6.18
+roberta-base (fine-tuned),M0056,2,6.0,1.28,-4.72
+roberta-base (fine-tuned),M0212,3,8.4,3.89,-4.51
+roberta-base (fine-tuned),M0222,3,6.8,2.31,-4.49
+roberta-base (fine-tuned),M0581,3,1.2,5.69,4.49
+roberta-base (fine-tuned),M0365,3,8.0,3.54,-4.46
+roberta-base (fine-tuned),M0472,3,1.2,5.44,4.24
+roberta-base (fine-tuned),M0190,1,1.6,5.1,3.5
+roberta-base (fine-tuned),M0459,3,8.75,5.34,-3.41
+roberta-base (fine-tuned),M0487,3,1.8,5.15,3.35
+Qwen3-4B-Instruct-2507 zero-shot,M0532,3,1.4,9.0,7.6
+Qwen3-4B-Instruct-2507 zero-shot,M0270,3,1.6,9.0,7.4
+Qwen3-4B-Instruct-2507 zero-shot,M0487,3,1.8,9.0,7.2
+Qwen3-4B-Instruct-2507 zero-shot,M0251,2,1.8,9.0,7.2
+Qwen3-4B-Instruct-2507 zero-shot,M0111,0,1.2,7.61,6.41
+Qwen3-4B-Instruct-2507 zero-shot,M0065,2,3.2,9.0,5.8
+Qwen3-4B-Instruct-2507 zero-shot,M0146,2,1.25,7.0,5.75
+Qwen3-4B-Instruct-2507 zero-shot,M0132,2,1.2,6.94,5.74
+Qwen3-4B-Instruct-2507 zero-shot,M0184,2,1.4,7.04,5.64
+Qwen3-4B-Instruct-2507 zero-shot,M0409,3,1.4,7.0,5.6
+"Qwen3-4B-Instruct-2507 zero-shot, rescaled",M0297,3,8.4,3.47,-4.93
+"Qwen3-4B-Instruct-2507 zero-shot, rescaled",M0272,3,8.2,3.44,-4.76
+"Qwen3-4B-Instruct-2507 zero-shot, rescaled",M0049,1,8.0,3.33,-4.67
+"Qwen3-4B-Instruct-2507 zero-shot, rescaled",M0532,3,1.4,6.0,4.6
+"Qwen3-4B-Instruct-2507 zero-shot, rescaled",M0365,3,8.0,3.43,-4.57
+"Qwen3-4B-Instruct-2507 zero-shot, rescaled",M0226,2,7.75,3.33,-4.42
+"Qwen3-4B-Instruct-2507 zero-shot, rescaled",M0270,3,1.6,5.95,4.35
+"Qwen3-4B-Instruct-2507 zero-shot, rescaled",M0194,3,7.4,3.09,-4.31
+"Qwen3-4B-Instruct-2507 zero-shot, rescaled",M0487,3,1.8,6.0,4.2
+"Qwen3-4B-Instruct-2507 zero-shot, rescaled",M0251,2,1.8,6.0,4.2
+Qwen3-4B-Instruct-2507 8-shot,M0532,3,1.4,9.0,7.6
+Qwen3-4B-Instruct-2507 8-shot,M0270,3,1.6,9.0,7.4
+Qwen3-4B-Instruct-2507 8-shot,M0184,2,1.4,8.71,7.31
+Qwen3-4B-Instruct-2507 8-shot,M0487,3,1.8,9.0,7.2
+Qwen3-4B-Instruct-2507 8-shot,M0251,2,1.8,9.0,7.2
+Qwen3-4B-Instruct-2507 8-shot,M0049,1,8.0,2.0,-6.0
+Qwen3-4B-Instruct-2507 8-shot,M0226,2,7.75,1.98,-5.77
+Qwen3-4B-Instruct-2507 8-shot,M0146,2,1.25,7.0,5.75
+Qwen3-4B-Instruct-2507 8-shot,M0543,1,1.5,7.0,5.5
+Qwen3-4B-Instruct-2507 8-shot,M0169,3,1.5,6.92,5.42

@@ -1,0 +1,18 @@
+measure,value,ci_low,ci_high
+sheets read (consent given),25,,
+sheets without consent (not read),0,,
+raters included,24,,
+raters excluded,1,,
+"alarm alpha (interval), main sentences",0.728,0.703,0.75
+"alarm alpha (ordinal), main sentences",0.736,0.715,0.754
+"alarm alpha (interval), 4 anchors seen by all (no CI: only 4 sentences)",0.695,,
+understood alpha (nominal),0.055,0.032,0.078
+ratings per sentence (mean / min),4.80 / 4,,
+sentences with 5+ ratings,480 of 600,,
+"reliability of a sentence's mean rating (from alpha, Spearman-Brown)",0.928,,
+"reliability of a sentence's mean rating (split-half, 200 random splits)",0.925,,
+share 'understood = no' (main sentences),0.287,,
+test-retest: mean absolute difference (points),1.26,,
+test-retest: share within 1 point,0.617,,
+test-retest: Spearman rho,0.726,,
+Spearman rho: finding tier vs sentence mean alarm,0.72,0.674,0.761

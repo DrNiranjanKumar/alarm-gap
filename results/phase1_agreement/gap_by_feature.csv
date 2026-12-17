@@ -1,0 +1,29 @@
+feature,tier,value,sentences,mean_alarm,ci_low,ci_high
+hedged,0,False,147,1.58,1.5,1.67
+hedged,0,True,3,3.6,1.4,5.0
+hedged,1,False,115,2.66,2.4,2.93
+hedged,1,True,35,2.76,2.31,3.28
+hedged,2,False,112,3.99,3.7,4.27
+hedged,2,True,38,4.55,4.13,4.97
+hedged,3,False,111,5.56,5.26,5.85
+hedged,3,True,39,5.79,5.29,6.24
+size,0,large words,7,2.02,1.33,2.93
+size,0,no size word,141,1.6,1.51,1.71
+size,0,small words,2,1.8,1.6,2.0
+size,1,large words,9,3.21,2.42,3.92
+size,1,no size word,112,2.67,2.42,2.94
+size,1,small words,29,2.59,2.02,3.2
+size,2,large words,13,3.25,2.3,4.24
+size,2,no size word,112,4.23,3.94,4.53
+size,2,small words,25,4.15,3.69,4.61
+size,3,large words,15,5.84,5.15,6.56
+size,3,no size word,92,5.7,5.4,5.96
+size,3,small words,43,5.37,4.76,5.93
+old_words,0,False,141,1.6,1.51,1.69
+old_words,0,True,9,2.06,1.37,2.98
+old_words,1,False,116,2.66,2.4,2.93
+old_words,1,True,34,2.78,2.28,3.31
+old_words,2,False,108,4.24,3.98,4.5
+old_words,2,True,42,3.86,3.34,4.36
+old_words,3,False,128,5.64,5.34,5.92
+old_words,3,True,22,5.51,5.0,6.05

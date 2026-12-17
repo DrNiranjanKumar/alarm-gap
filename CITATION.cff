@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper and this repository."
+title: "The alarm gap: code and lay-rating data"
+type: software
+authors:
+  - family-names: "Kumar"
+    given-names: "Niranjan"
+license: MIT
+repository-code: "https://github.com/DrNiranjanKumar/alarm-gap"
+version: "1.0.0"
+date-released: "2026-12-17"
+keywords:
+  - radiology reports
+  - lay readers
+  - perceived risk
+  - consumer health information
+  - natural language processing
+preferred-citation:
+  type: article
+  title: "The alarm gap: How lay readers react to radiology report sentences, and whether language models can tell"
+  authors:
+    - family-names: "Kumar"
+      given-names: "Niranjan"
+  journal: "Journal of the Association for Information Science and Technology"
+  year: 2027
+  notes: "Under review"

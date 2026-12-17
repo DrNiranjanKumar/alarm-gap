@@ -1,0 +1,16 @@
+\begin{tabular}{llllr}
+\toprule
+predictor & MAE & Pearson r & Spearman rho & Spearman with tier \\
+\midrule
+Lay readers (the target: mean of the readers) &  &  &  & 0.72 \\
+Tier only (knows true severity) & 1.03 (0.96 to 1.10) & 0.74 (0.69 to 0.78) & 0.67 (0.62 to 0.71) & 0.97 \\
+Alarm word list & 1.03 (0.96 to 1.10) & 0.73 (0.69 to 0.78) & 0.69 (0.64 to 0.74) & 0.83 \\
+Learned word list (TF-IDF + ridge) & 0.97 (0.90 to 1.04) & 0.77 (0.74 to 0.80) & 0.75 (0.72 to 0.78) & 0.73 \\
+Bio_ClinicalBERT (fine-tuned) & 0.81 (0.74 to 0.87) & 0.82 (0.79 to 0.85) & 0.77 (0.74 to 0.80) & 0.79 \\
+roberta-base (fine-tuned) & 0.80 (0.74 to 0.86) & 0.83 (0.80 to 0.86) & 0.79 (0.76 to 0.82) & 0.77 \\
+Qwen3-4B-Instruct-2507 zero-shot & 2.09 (1.97 to 2.21) & 0.36 (0.28 to 0.42) & 0.49 (0.42 to 0.55) & 0.63 \\
+Qwen3-4B-Instruct-2507 zero-shot, rescaled & 1.69 (1.62 to 1.76) & 0.34 (0.27 to 0.41) & 0.31 (0.24 to 0.39) & 0.47 \\
+Qwen3-4B-Instruct-2507 8-shot & 1.36 (1.26 to 1.47) & 0.63 (0.57 to 0.69) & 0.64 (0.59 to 0.69) & 0.81 \\
+One lay reader vs the other readers (human reference) & 1.03 (0.99 to 1.08) & 0.81 (0.80 to 0.83) & 0.79 (0.77 to 0.80) &  \\
+\bottomrule
+\end{tabular}

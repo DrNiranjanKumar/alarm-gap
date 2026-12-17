@@ -1,0 +1,7 @@
+panel,item_id,report_uid,tier,tier_name,lay_mean,gap,sentence,image_file
+a,M0137,CXR996,0,normal / ruled out,1.5,in line,"No pneumothorax, effusion, or pneumonia.",
+b,M0049,CXR1619,1,incidental,8.0,sounds worse,"The lungs are mildly hypoinflated but clear of focal airspace disease, pneumothorax, or pleural effusion.",
+c,M0527,CXR167,1,incidental,5.2,sounds worse,An old calcified granuloma is present in the left upper lobe.,
+d,M0341,CXR91,3,possibly serious,7.6,in line,Moderate sized right pneumothorax.,
+e,M0135,CXR313,3,possibly serious,1.0,sounds milder,Small pleural effusions.,
+f,M0270,CXR689,3,possibly serious,1.6,sounds milder,Multiple nodules in both the left and right lungs consistent with neoplasm.,

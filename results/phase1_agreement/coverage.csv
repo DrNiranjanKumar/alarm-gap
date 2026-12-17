@@ -1,0 +1,26 @@
+set,included_raters,n_included,excluded_or_no_consent,action
+S01,S01A,1,,OK
+S02,,0,S02A,needs a rater: make a replacement sheet for this set
+S03,S03A,1,,OK
+S04,S04A,1,,OK
+S05,S05A,1,,OK
+S06,S06A,1,,OK
+S07,S07A,1,,OK
+S08,S08A,1,,OK
+S09,S09A,1,,OK
+S10,S10A,1,,OK
+S11,S11A,1,,OK
+S12,S12A,1,,OK
+S13,S13A,1,,OK
+S14,S14A,1,,OK
+S15,S15A,1,,OK
+S16,S16A,1,,OK
+S17,S17A,1,,OK
+S18,S18A,1,,OK
+S19,S19A,1,,OK
+S20,S20A,1,,OK
+S21,S21A,1,,OK
+S22,S22A,1,,OK
+S23,S23A,1,,OK
+S24,S24A,1,,OK
+S25,S25A,1,,OK

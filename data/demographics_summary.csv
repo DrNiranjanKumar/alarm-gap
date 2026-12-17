@@ -1,0 +1,18 @@
+question,answer,raters,share
+age_band,35-44,16,0.667
+age_band,45-54,6,0.25
+age_band,(blank),2,0.083
+education,master,11,0.458
+education,bachelor,6,0.25
+education,doctorate,4,0.167
+education,(blank),2,0.083
+education,diploma,1,0.042
+health_background,none,24,1.0
+read_own_report,yes,19,0.792
+read_own_report,no,2,0.083
+read_own_report,(blank),2,0.083
+read_own_report,not sure,1,0.042
+had_chest_xray,yes,23,0.958
+had_chest_xray,(blank),1,0.042
+english_reading,easy,23,0.958
+english_reading,(blank),1,0.042

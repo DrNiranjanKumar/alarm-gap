@@ -1,0 +1,7 @@
+category,sentences,gap,lay mean alarm,tier,Alarm word list: within 1 point,Learned word list (TF-IDF + ridge): within 1 point,Bio_ClinicalBERT (fine-tuned): within 1 point,roberta-base (fine-tuned): within 1 point,Qwen3-4B-Instruct-2507 zero-shot: within 1 point,Qwen3-4B-Instruct-2507 8-shot: within 1 point
+serious finding described as small/mild,9,sounds milder,2.155555555555555,3,1 of 9,3 of 9,4 of 9,6 of 9,1 of 9,1 of 9
+"serious finding, other wording",7,sounds milder,2.678571428571428,3,2 of 7,2 of 7,4 of 7,3 of 7,1 of 7,2 of 7
+old calcified finding (benign) sounds alarming,6,sounds worse,5.2,1,1 of 6,2 of 6,4 of 6,3 of 6,5 of 6,1 of 6
+negated or resolved finding read as present,3,sounds worse,6.166666666666667,"0, 1",0 of 3,1 of 3,0 of 3,1 of 3,2 of 3,0 of 3
+"benign finding with frightening words (scar, lesion)",2,sounds worse,5.5,1,2 of 2,1 of 2,0 of 2,2 of 2,2 of 2,1 of 2
+"serious finding, plain listing (no size/urgency words)",2,sounds milder,1.7,3,0 of 2,0 of 2,0 of 2,0 of 2,0 of 2,0 of 2

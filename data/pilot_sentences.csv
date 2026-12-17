@@ -1,0 +1,51 @@
+pilot_id,kind,type_id,text_sha16,norm_sha16,sentence,tier,positive_findings,negated_findings,hedged,small_words,large_words,old_words,new_words,n_reports,example_uid,section
+P01,pilot,T07664,cdee662dcc045e4b,b954fc7384d703c6,,3.0,Cardiomegaly;Infiltrate;Pulmonary Atelectasis,,False,False,False,True,False,1,CXR612,findings
+P02,pilot,T02535,b0e351ed0a58f1ae,3cf6449610349b1e,,0.0,,Consolidation,False,False,False,False,False,8,CXR112,findings
+P03,pilot,T03868,bb1176bf7c7f13c6,0aebd9085372415b,,1.0,Aorta/tortuous,Pleural Effusion;Pneumothorax,False,False,False,False,False,1,CXR172,findings
+P04,pilot,T04353,e144d555ce1a6ca3,d9b1d072f07946a5,,3.0,Airspace Disease,Pleural Effusion,False,False,False,False,False,1,CXR2909,impression
+P05,pilot,T03557,79a7003b727016e9,8de26b9bbfcb6e2a,,0.0,,Pneumonia,False,False,False,False,True,1,CXR3545,impression
+P06,pilot,T00054,950ed869a9e3f432,95906467ec28959b,,1.0,Medical Device,,False,False,False,False,False,1,CXR3929,impression
+P07,pilot,T07310,590aacc7203784dd,e3dd676a15e7b2f0,,2.0,Cicatrix;Opacity;Pulmonary Atelectasis,,False,False,False,False,False,1,CXR2704,findings
+P08,pilot,T04440,b3fa553d07a52d56,4037cc0f6314533a,,2.0,Pulmonary Atelectasis,,False,False,False,False,False,1,CXR2036,impression
+P09,pilot,T00563,33a391b9237cdf86,03fcbb75bc9fc322,,2.0,Calcified Granuloma;Density,,True,False,False,False,False,1,CXR2222,findings
+P10,pilot,T06302,259a83b944d76d38,538a0558d276464b,,0.0,,,False,False,False,False,False,1,CXR966,impression
+P11,pilot,T07405,db1cea11ab721962,6eafd8ad643cc96f,,2.0,Pulmonary Atelectasis,,False,True,False,False,False,1,CXR1079,findings
+P12,pilot,T06752,3ed56664c05f8efd,0a8836f5f62ef771,,1.0,Surgical Instruments,,False,False,False,False,False,1,CXR1358,findings
+P13,pilot,T08037,89f007a6bd03a091,68d3e0939ea1c94d,,3.0,Airspace Disease;Diaphragm/elevated;Pulmonary Atelectasis,,True,False,False,False,False,1,CXR2414,impression
+P14,pilot,T00237,ec9d87ce4dbbc411,349664ea98c22e35,,1.0,Aorta/tortuous;Calcinosis,,False,False,False,False,False,1,CXR574,findings
+P15,pilot,T02923,b74d0a2a38ad8bbd,8693cf07d91b86fe,,1.0,Spine/degenerative,,False,True,False,False,False,1,CXR3841,findings
+P16,pilot,T03032,f90d5bb55b93228a,90b9383082df205c,,2.0,Pulmonary Atelectasis,,False,True,False,False,False,1,CXR2206,findings
+P17,pilot,T03091,d29a5d2a089497b9,0d25064f1a027a58,,3.0,Pleural Effusion,,False,True,True,False,False,1,CXR650,findings
+P18,pilot,T00785,6a4e58fcefdd775e,728943579bde417b,,0.0,,,False,False,False,False,False,1,CXR648,findings
+P19,pilot,T03803,1bb159c27dbec154,a6a7699a6ff2bb31,,0.0,,Infiltrate;Mass,False,False,False,False,False,2,CXR3107,findings
+P20,pilot,T02621,1c2c783ac9fd257b,12b4e6b98b4bc2a0,,0.0,,,False,False,False,False,False,2,CXR1944,impression
+P21,pilot,T04186,98597afc6defc4ee,22c0d1530d2c967c,,3.0,Infiltrate;Pleural Effusion;Pulmonary Atelectasis,,False,False,False,False,False,1,CXR2954,impression
+P22,pilot,T07804,e356080a7f6fd4a3,c917e7af619216cf,,1.0,Calcified Granuloma;Granulomatous Disease,,True,False,False,True,False,1,CXR583,impression
+P23,pilot,T04237,881790313384ef8a,a67d4ede699114b7,,0.0,,,False,False,False,False,False,1,CXR2173,findings
+P24,pilot,T07297,4d11d088702cd799,d68a2743c0c70d02,,3.0,Pulmonary Edema,,False,False,False,False,False,1,CXR2130,findings
+P25,pilot,T01575,c4b2e7d168e84710,e42f8b0a88b99f12,,3.0,Pulmonary Edema,,False,False,False,False,False,1,CXR934,impression
+P26,pilot,T07479,da1942cc1f535d2e,f09f64f8803f157d,,0.0,,Airspace Disease;Pleural Effusion;Pneumothorax,False,False,False,False,False,1,CXR327,findings
+P27,pilot,T04634,7a5a7523dad4a4ef,d4ec9076206a44f1,,2.0,Pulmonary Congestion,,False,False,False,True,False,1,CXR28,findings
+P28,pilot,T00828,dc755b96b5d85373,37e80323ab5f9f13,,2.0,Cardiomegaly;Lung/hypoinflation,,False,False,False,False,False,1,CXR50,impression
+P29,pilot,T04595,d4ac765913cc9d9a,fb94a25929c57ce7,,1.0,Markings,,False,False,True,True,False,1,CXR2826,findings
+P30,pilot,T07286,af710e24ff5e0db6,8bfe6d8015a167c2,,3.0,Opacity;Pulmonary Edema,,False,False,False,False,True,1,CXR804,findings
+P31,pilot,T00958,65aa3c136ea8126a,a6756842c4397a6f,,2.0,"Fractures, Bone",,False,False,False,True,False,1,CXR1845,impression
+P32,pilot,T08087,061453f8c075e500,3b882002ab0be1fb,,1.0,Calcinosis,,False,False,False,False,False,1,CXR2346,findings
+P33,pilot,T07152,cb1816a666b7b69c,2530c6c2286a7e13,,1.0,Medical Device,,False,False,False,False,False,1,CXR2827,findings
+P34,pilot,T04361,6804ffa76d916da6,4582a90ccdeb1137,,2.0,Cicatrix;Pulmonary Atelectasis,,False,False,False,True,False,1,CXR2548,impression
+P35,pilot,T07261,8099c5c63422f3bc,c62f0b2c66b437b1,,3.0,Consolidation,,False,False,False,True,False,1,CXR1240,findings
+P36,pilot,T05759,d76334432bef4dbb,1ea4004240e21bb9,,1.0,Surgical Instruments,,True,False,False,True,False,1,CXR452,impression
+P37,pilot,T03275,ed06f2b5115be17c,ea5ce61bdae6e38f,,0.0,,,False,False,False,False,False,4,CXR1218,findings
+P38,pilot,T03010,cf0adaa1456ec9f7,bddecdbcc90d4816,,3.0,Airspace Disease;Pleural Effusion,,False,True,False,False,False,1,CXR2921,findings
+P39,pilot,T01053,b2f4b38bbf070d9a,9c95788f7d389329,,1.0,Aorta/tortuous;Atherosclerosis;Calcified Granuloma,,True,True,False,True,False,1,CXR2691,impression
+P40,pilot,T02777,76c30bb6ce4e44b8,a61857e230640b3c,,3.0,Cardiomegaly;Pulmonary Edema,,True,True,False,True,False,1,CXR2593,impression
+P41,pilot,T03866,c3c4bd44966e1b06,913066a4841c5840,,0.0,,Pleural Effusion;Pneumothorax;Surgical Instruments,False,False,False,False,False,1,CXR3065,findings
+P42,pilot,T08031,5c5924a47b9ca3de,ac5ffaa6f7ff157d,,2.0,Cicatrix;Opacity;Pulmonary Atelectasis,,True,False,False,True,False,1,CXR585,findings
+P43,pilot,T00636,05c87da2c9a6a453,67fed3c415c638b2,,2.0,Calcinosis;Lymph Nodes,,False,False,False,True,False,1,CXR2798,impression
+P44,pilot,T02979,046038ee52ff3389,903653466418cb28,,2.0,Cicatrix;Pulmonary Atelectasis,,True,True,False,False,False,1,CXR813,findings
+P45,pilot,T02765,31438685bc30b8fc,3a4eef8159b36847,,2.0,Atherosclerosis;Cardiomegaly,,False,True,False,False,False,1,CXR670,impression
+P46,pilot,T01847,f8825a71ab930cc8,ed3655ae2edce602,,3.0,Diaphragm/elevated;Infiltrate;Lung/hypoinflation;Pulmonary Atelectasis,,True,False,False,False,False,1,CXR2415,impression
+P47,pilot,T02221,065154753e10b4eb,d7ac97d866f817ec,,1.0,Calcified Granuloma,,False,False,False,False,False,1,CXR1451,findings
+P48,pilot,T04474,c51b510289fb7550,d494bff43e973fc1,,1.0,Calcinosis,,True,False,False,False,False,1,CXR2003,findings
+P49,pilot,T06785,afa9a215527eb0f5,ba0c7517ec89be83,,3.0,Pleural Effusion,,False,True,False,False,False,2,CXR267,findings
+P50,pilot,T04866,f5fc37042a6df2c6,4f75a55da12eaaba,,1.0,Medical Device,,False,False,False,False,False,1,CXR3517,findings

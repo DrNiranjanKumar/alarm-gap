@@ -1,0 +1,12 @@
+setting,value
+report file,main_report.xlsx
+raters included,24
+raters left out,S02A
+folds,5
+BERT models,"emilyalsentzer/Bio_ClinicalBERT, roberta-base"
+BERT runs (seeds),3
+BERT epochs,10
+LLM,Qwen3-4B-Instruct-2507
+few-shot examples,8
+sentences,600
+reliability of lay mean,0.925

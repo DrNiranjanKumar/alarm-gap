@@ -1,0 +1,30 @@
+gap,item_id,tier,primary_finding,mean_alarm,sd,n
+sounds worse than the finding,M0049,1,Lung/hypoinflation,8.0,0.0,5
+sounds worse than the finding,M0059,1,Cicatrix,6.0,1.58,5
+sounds worse than the finding,M0105,0,,5.5,0.58,4
+sounds worse than the finding,M0554,1,Calcinosis,5.4,0.89,5
+sounds worse than the finding,M0527,1,Calcified Granuloma,5.2,1.3,5
+sounds worse than the finding,M0042,1,Calcified Granuloma,5.2,0.84,5
+sounds worse than the finding,M0047,1,Calcified Granuloma,5.2,0.84,5
+sounds worse than the finding,M0443,1,Calcified Granuloma,5.2,1.3,5
+sounds worse than the finding,M0037,1,Cicatrix,5.0,1.58,5
+sounds worse than the finding,M0099,1,Calcified Granuloma,5.0,1.0,5
+sounds worse than the finding,M0571,0,,5.0,1.22,5
+sounds milder than the finding,M0135,3,Pleural Effusion,1.0,0.0,5
+sounds milder than the finding,M0472,3,Pleural Effusion,1.2,0.45,5
+sounds milder than the finding,M0581,3,Infiltrate,1.2,0.45,5
+sounds milder than the finding,M0409,3,Pleural Effusion,1.4,0.89,5
+sounds milder than the finding,M0598,3,Pleural Effusion,1.4,0.55,5
+sounds milder than the finding,M0532,3,Consolidation,1.4,0.55,5
+sounds milder than the finding,M0169,3,Pleural Effusion,1.5,1.0,4
+sounds milder than the finding,M0319,3,Pleural Effusion,1.6,0.89,5
+sounds milder than the finding,M0270,3,Mass,1.6,0.89,5
+sounds milder than the finding,M0487,3,Mass,1.8,0.84,5
+sounds milder than the finding,M0380,3,Pleural Effusion,2.0,1.15,4
+sounds milder than the finding,M0422,3,Pleural Effusion,3.2,1.48,5
+sounds milder than the finding,M0332,3,Infiltrate,3.25,1.26,4
+sounds milder than the finding,M0371,3,Infiltrate,3.4,1.67,5
+sounds milder than the finding,M0357,3,Pleural Effusion,3.8,1.3,5
+sounds milder than the finding,M0576,3,Pleural Effusion,3.8,2.17,5
+sounds milder than the finding,M0241,3,Infiltrate,4.0,2.35,5
+sounds milder than the finding,M0166,3,Infiltrate,4.0,1.83,4
