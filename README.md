@@ -1,7 +1,7 @@
 # The alarm gap
 
-Code and data for the paper **"The alarm gap: How lay readers react to radiology report sentences, and whether
-language models can tell"** (submitted to *JASIST*).
+Code and data for the paper **"Perceived alarm versus clinical severity in chest radiograph reports: A lay-annotated
+benchmark for transformer-based language models"** (submitted to *JASIST*).
 
 We asked 24 lay readers how worried each of 600 chest X-ray report sentences would make them (1-9 scale,
 2,880 ratings in an overlapping design). We then compared that alarm with the clinical weight of the finding
