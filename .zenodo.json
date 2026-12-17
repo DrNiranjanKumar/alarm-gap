@@ -1,7 +1,7 @@
 {
   "title": "The alarm gap: code and lay-rating data",
   "upload_type": "software",
-  "description": "Code, notebooks, sentence keys and anonymised lay alarm ratings (600 chest X-ray report sentences, 24 lay raters, 2,880 ratings) for the paper 'The alarm gap: How lay readers react to radiology report sentences, and whether language models can tell'. Report text and images from the IU X-ray (Open-i) collection are not included (CC BY-NC-ND 4.0); a script restores the sentences from the user's own copy.",
+  "description": "Code, notebooks, sentence keys and anonymised lay alarm ratings (600 chest X-ray report sentences, 24 lay raters, 2,880 ratings) for the paper 'Perceived alarm versus clinical severity in chest radiograph reports: A lay-annotated benchmark for transformer-based language models'. Report text and images from the IU X-ray (Open-i) collection are not included (CC BY-NC-ND 4.0); a script restores the sentences from the user's own copy.",
   "creators": [{"name": "Kumar, Niranjan"}],
   "license": "MIT",
   "keywords": ["radiology reports", "lay readers", "perceived risk", "consumer health information", "natural language processing"],
