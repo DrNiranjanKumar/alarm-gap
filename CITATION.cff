@@ -22,7 +22,7 @@ keywords:
   - natural language processing
 preferred-citation:
   type: article
-  title: "The alarm gap: How lay readers react to radiology report sentences, and whether language models can tell"
+  title: "Perceived alarm versus clinical severity in chest radiograph reports: A lay-annotated benchmark for transformer-based language models"
   authors:
     - family-names: "Kumar"
       given-names: "Niranjan"
